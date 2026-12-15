@@ -1,0 +1,11 @@
+{
+  "name": "estimate-ticket",
+  "displayName": "Estimate Ticket",
+  "version": "0.1.0",
+  "description": "Estimate effort, complexity and risk of a ticket from its tracker and the codebase. Read-only.",
+  "author": {
+    "name": "mihir-bog",
+    "email": "325569957+mihir-bog@users.noreply.github.com"
+  },
+  "keywords": ["estimation", "tickets", "gitlab", "github", "jira"]
+}

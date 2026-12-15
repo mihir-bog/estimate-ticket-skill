@@ -21,16 +21,32 @@ estimate after you approve the exact payload.
 
 ## Install
 
+### For a team (Cursor Team Marketplace)
+
+A Cursor admin adds this repository under Dashboard, Plugins, Team Marketplaces, imports
+`https://github.com/mihir-bog/estimate-ticket-skill`, and marks the `estimate-ticket` plugin as
+Required. It then installs for everyone on the team, including Cloud Agents.
+
+### For one person
+
 Copy or symlink the skill folder into your Cursor skills directory:
 
 ```bash
 git clone https://github.com/mihir-bog/estimate-ticket-skill.git
 mkdir -p ~/.cursor/skills
-ln -s "$PWD/estimate-ticket-skill/skills/estimate-ticket" ~/.cursor/skills/estimate-ticket
+ln -s "$PWD/estimate-ticket-skill/plugins/estimate-ticket/skills/estimate-ticket" ~/.cursor/skills/estimate-ticket
 ```
 
 Any agent that reads `SKILL.md` files can use it. You need the tracker's MCP server connected in
 your agent for ticket reads.
+
+## Layout
+
+```text
+.cursor-plugin/marketplace.json                          marketplace manifest
+plugins/estimate-ticket/.cursor-plugin/plugin.json       plugin manifest
+plugins/estimate-ticket/skills/estimate-ticket/SKILL.md  the skill
+```
 
 ## Use
 
